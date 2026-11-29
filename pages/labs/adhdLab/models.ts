@@ -3,7 +3,7 @@
 // wear the skull's look: every triangle a line, fading with depth.
 import { THEME } from "./ai-theme";
 import * as THREE from "three";
-import { depthSteps, wireMesh } from "../contact/skull/parts";
+import { depthSteps, wireMesh } from "../../../src/contact/skull/parts";
 import { COLORS, follow, roleOf, tint } from "./wire-kit";
 
 const cache = new Map<string, Promise<THREE.BufferGeometry>>();

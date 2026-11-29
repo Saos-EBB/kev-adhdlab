@@ -7,9 +7,9 @@
 //
 // The programs are the bootcamp originals; their console output stays German.
 
-import { runJava, warmUp, writeFiles, type JavaProcess } from "../../projects/widgets/java-runner";
-import { Terminal } from "../../projects/widgets/terminal";
-import { UI } from "../../i18n/ui";
+import { runJava, warmUp, writeFiles, type JavaProcess } from "../../../src/projects/widgets/java-runner";
+import { Terminal } from "../../../src/projects/widgets/terminal";
+import { UI } from "../../../src/i18n/ui";
 
 import pokemonRaw from "../../../java/src/Persistierung/PokemonRawData?raw";
 import attackRaw from "../../../java/src/Persistierung/AttackRawData?raw";

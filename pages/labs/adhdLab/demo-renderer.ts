@@ -16,8 +16,8 @@
 //
 // Loaded lazily by demos.ts, as is every model.
 
-import { UI } from "../../i18n/ui";
-import { loadCranium } from "../../projects/widgets/renderer-models/cranium";
+import { UI } from "../../../src/i18n/ui";
+import { loadCranium } from "../../../src/projects/widgets/renderer-models/cranium";
 
 interface Model {
   vs: { x: number; y: number; z: number }[];
@@ -31,7 +31,7 @@ const MODELS = [
   { id: "craniumCut01", label: UI.rModels.craniumCut01 },
 ] as const;
 
-const loaders = import.meta.glob("../../projects/widgets/renderer-models/*.js") as Record<
+const loaders = import.meta.glob("../../../src/projects/widgets/renderer-models/*.js") as Record<
   string,
   () => Promise<{ default: Model }>
 >;
@@ -245,7 +245,7 @@ export function mount(host: HTMLElement, hint: string): DemoRenderer {
     if (!next) {
       status.textContent = UI.rLoading;
       try {
-        const model = id === "craniumCut01" ? await loadCranium() : (await loaders[`../../projects/widgets/renderer-models/${id}.js`]()).default;
+        const model = id === "craniumCut01" ? await loadCranium() : (await loaders[`../../../src/projects/widgets/renderer-models/${id}.js`]()).default;
         next = buildMesh(model);
         cache.set(id, next);
       } catch {

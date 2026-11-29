@@ -4,7 +4,7 @@
 // light sweeping over it; clicks, hovers and dragging the skull spark. The
 // room behind the menu gets light, shade and a mirroring floor (room-light.ts). The
 // glow, shine and slam-ins are CSS (loud.css), keyed on <html data-fx="loud">,
-// which adhdActivated.html sets. Without it every function here does nothing.
+// which pages/adhdActivated/index.html sets. Without it every function here does nothing.
 //
 // Reduced motion switches all of it off (the attribute goes, so the CSS too).
 // Full-screen flashes are at least FLASH_GAP apart: never three a second.

@@ -12,12 +12,12 @@
 // The carousel is driven by the page's own scroll (.ai-page scrolls, not the
 // window), so not by carousel.ts: each card gets a stretch of it, slides in,
 // rides (the same "ride" events carousel.ts sends) and slides out.
-import { projectCards } from "../../projects/projects-data";
-import { esc, type ProjectCard } from "../../projects/project-cards";
-import { mountGithubGraph } from "../../contact/github-graph";
-import { engHref, hasEngineering } from "../../engineering";
-import { UI } from "../../i18n/ui";
-import { live } from "../../i18n";
+import { projectCards } from "../../../src/projects/projects-data";
+import { esc, type ProjectCard } from "../../../src/projects/project-cards";
+import { mountGithubGraph } from "../../../src/contact/github-graph";
+import { engHref, hasEngineering } from "../../../src/engineering";
+import { UI } from "../../../src/i18n/ui";
+import { live } from "../../../src/i18n";
 import { demosHtml } from "./demos";
 import "./show.css";
 
