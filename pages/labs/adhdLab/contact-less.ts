@@ -15,11 +15,11 @@
 // here it simply plays at that same speed once the page is open (mount).
 // "Scrolling back up" is a wheel up / swipe down / upward scroll of the page.
 import gsap from "gsap";
-import { TIMINGS } from "../../timings";
-import { UI } from "../../i18n/ui";
-import { applyMouseForce, makeBody, stepPhysics, type PhysicsBody } from "../../contact/contact-physics";
-import { mountRaygunButton } from "../../raygun/raygun";
-import { mountGithubGraph } from "../../contact/github-graph";
+import { TIMINGS } from "../../../src/core/timings";
+import { UI } from "../../../src/i18n/ui";
+import { applyMouseForce, makeBody, stepPhysics, type PhysicsBody } from "../../../src/contact/contact-physics";
+import { mountRaygunButton } from "../../../src/raygun/raygun";
+import { mountGithubGraph } from "../../../src/contact/github-graph";
 import "./contact-less.css";
 
 const TIMING = TIMINGS.contact;

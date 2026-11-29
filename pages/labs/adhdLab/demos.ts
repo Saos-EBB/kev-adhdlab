@@ -16,11 +16,11 @@
 // demosHtml() is the markup, mountDemos() wires it inside .ai-page (which
 // scrolls, not the window: the observers use it as their root).
 
-import { projectCards } from "../../projects/projects-data";
-import { esc } from "../../projects/project-cards";
-import { hasConsent, grantConsent } from "../../consent";
-import { UI } from "../../i18n/ui";
-import { live } from "../../i18n";
+import { projectCards } from "../../../src/projects/projects-data";
+import { esc } from "../../../src/projects/project-cards";
+import { hasConsent, grantConsent } from "../../../src/core/consent";
+import { UI } from "../../../src/i18n/ui";
+import { live } from "../../../src/i18n";
 import type { DemoRenderer } from "./demo-renderer";
 import type { JavaConsole } from "./demo-java";
 import "./demos.css";
@@ -301,7 +301,7 @@ export function mountDemos(page: HTMLElement, scrollTo: (y: number) => void): { 
   const startDots = () => {
     if (dots || dStage.dataset.loading) return;
     dStage.dataset.loading = "1";
-    Promise.all([import("../../../packages/face-dots/src"), import("../../projects/face-dots-site")]).then(([fd, site]) => {
+    Promise.all([import("../../../packages/face-dots/src"), import("../../../src/projects/face-dots-site")]).then(([fd, site]) => {
       if (stopped) return;
       dStage.querySelector(".dx-preview")?.remove();
       const canvas = dStage.querySelector("canvas")!;

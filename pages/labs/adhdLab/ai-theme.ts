@@ -1,7 +1,7 @@
 // The page's two looks: white on cherry, or baby blue on white with a cherry
 // accent. Read at load (the page's head sets data-ai-theme on <html> already),
 // switched in place: the CSS follows the attribute, the scenes follow onTheme.
-import { spillSwitch } from "../theme/spill";
+import { spillSwitch } from "../../../src/theme/spill";
 
 const KEY = "kev-ai-theme";
 const read = () => {

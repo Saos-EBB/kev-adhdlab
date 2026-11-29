@@ -1,4 +1,4 @@
-// LAB COPY of src/aggressive (forked 2026-11-28) for experimenting; the live page is /adhdActivated.
+// LAB COPY of pages/adhdActivated (forked 2026-11-28) for experimenting; the live page is /adhdActivated.
 // /adhdActivated, the start page: the site as a room. Its pages have routes of
 // their own below it (see syncRoute). The main page's grid
 // grows in as the loading screen, the screen's edge glows once, then the grid
@@ -19,15 +19,15 @@
 // The skull, blade and flying blood are the contact section's scene; only the
 // paint on the walls is new.
 import gsap from "gsap";
-import { createSkullScene, type SkullScene } from "../../contact/skull/skull-scene";
-import { ABOUT } from "../../about/about-content";
-import { initEngineering } from "../../engineering";
-import { projectCards, relocalizeCards } from "../../projects/projects-data";
-import { LANG, live, onLang, switchLang, type Lang } from "../../i18n";
-import { revokeConsent, type ConsentId } from "../../consent";
-import { DATENSCHUTZ, IMPRESSUM } from "../../legal/legal-content";
-import { renderConsents } from "../../legal/legal-overlay";
-import { UI } from "../../i18n/ui";
+import { createSkullScene, type SkullScene } from "../../../src/contact/skull/skull-scene";
+import { ABOUT } from "../../../src/about/about-content";
+import { initEngineering } from "../../../src/engineering";
+import { projectCards, relocalizeCards } from "../../../src/projects/projects-data";
+import { LANG, live, onLang, switchLang, type Lang } from "../../../src/i18n";
+import { revokeConsent, type ConsentId } from "../../../src/core/consent";
+import { DATENSCHUTZ, IMPRESSUM } from "../../../src/legal/legal-content";
+import { renderConsents } from "../../../src/legal/legal-overlay";
+import { UI } from "../../../src/i18n/ui";
 import { contactHtml, mountContact } from "./contact-less";
 import { mountShow, showHtml, storyClick, storyHtml } from "./show";
 import { mountDemos } from "./demos";
