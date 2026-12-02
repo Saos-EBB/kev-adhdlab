@@ -45,7 +45,7 @@ Was im Lab neu ist (Kopfkommentare von `show.ts` und `demos.ts`):
 
 **Schwere Teile erst bei Bedarf**: Die Java-Konsole (`demo-java.ts`), CheerpJ, der Renderer und FaceDots sind eigene Chunks und laden erst beim Start der Demo. CheerpJ und das MediaPipe-Modell laden zusätzlich erst nach Einwilligung (`src/core/consent.ts`).
 
-**Geteilte Module** (`src/`): Projektdaten und Karten (`src/projects/`), Kontakt-Physik (`src/contact/contact-physics.ts`), Schädel (`src/contact/skull/`), Sprachen de/en/ru/ja (`src/i18n/`, ru/ja KI-übersetzt und so gekennzeichnet), Engineering-Overlay (`src/engineering/`), Viewport-Höhen-Probe (`src/core/viewport.ts`), Rechtstexte (`src/legal/`). `packages/face-dots/` ist ein lokales Paket.
+**Geteilte Module** (`src/`): Projektdaten und Karten (`src/projects/`), Kontakt-Physik (`src/contact/contact-physics.ts`), Schädel (`src/contact/skull/`), Sprachen de/en/ru/ja (`src/i18n/`, ru/ja KI-übersetzt und so gekennzeichnet), Engineering-Overlay (`src/engineering/`, ausgeblendet: Code bleibt, Flag `ENGINEERING_ENABLED` in `src/engineering/index.ts`; alte `#eng/…`-Hashes werden still entfernt), Viewport-Höhen-Probe (`src/core/viewport.ts`), Rechtstexte (`src/legal/`). `packages/face-dots/` ist ein lokales Paket.
 
 **api/**: zwei Vercel-Funktionen ohne Token.
 - `api/contributions.ts` liest den Contribution-Kalender aus dem öffentlichen GitHub-Profil-HTML (`api/_contributions.ts`).
@@ -72,7 +72,7 @@ Zahlen aus `npm run build` (Vite 8) am 2026-12-02.
 - `FORCE_MOTION = true` in `wire-kit.ts` ignoriert `prefers-reduced-motion`, während `/tryout` und `loud.ts` es respektieren.
 - Keine Tests, kein Smoke-Check der Routen, keine CSP und keine Security-Header in `vercel.json`. Das Inline-Script im Head von `pages/labs/adhdLab/index.html` müsste für eine strenge CSP erst in ein Modul.
 - `api/_contributions.ts` und `api/_hours.ts` rufen `fetch` ohne Timeout auf. Bei Fehlern antwortet die Vercel-Route mit Text, die Dev-Middleware mit JSON `null`.
-- Bekannte Lücken: `/tryout` erwartet `/tryout/hund.jpg` und `/tryout/sohn.jpg`, die fehlen (die Szenen bleiben leer). Einige Links (`/links`, `/adhdActivated`, `/lessLab`, `/ct-look`) zeigen auf Seiten, die seit der Aufteilung in anderen Repos liegen.
+- Bekannte Lücken: `/tryout` erwartet `/tryout/hund.jpg` und `/tryout/sohn.jpg`, die fehlen (die Szenen bleiben leer).
 - Groß: `dist/` ist rund 43 MB, vor allem durch die MediaPipe-WASM-Datei und Medien in `public/`.
 
 ## Lokal starten
