@@ -42,7 +42,7 @@ const CARDS: Card[] = [
     </ul>`,
   },
   { side: "l", kanji: "息子", photo: "/tryout/sohn.jpg", read: "musuko · Sohn", seal: "七", html: `<h2>Mein Sohn</h2><p>Ausgleich zum Coden und Lernen finde ich in der Natur und bei meiner Familie, allen voran bei meinem Sohn.</p><p>Er will an meine Tastatur, sobald ich daran sitze — also habe ich ihm den Oskalizer gebaut.</p>` },
-  { side: "l", kanji: "続く", read: "tsuzuku · geht weiter", seal: "終", html: `<h2>Und weiter</h2><p><a href="/adhdActivated">zur Hauptseite</a> · <a href="/links">alle Links</a></p>` },
+  { side: "l", kanji: "続く", read: "tsuzuku · geht weiter", seal: "終", html: `<h2>Und weiter</h2><p><a href="https://kev-active.vercel.app/adhdActivated">zur Hauptseite</a> · <a href="https://kev-me.vercel.app/links">alle Links</a></p>` },
 ];
 
 const calm = matchMedia("(prefers-reduced-motion: reduce)").matches;

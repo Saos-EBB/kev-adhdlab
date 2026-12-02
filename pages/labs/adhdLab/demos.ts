@@ -144,7 +144,7 @@ const rendererHtml = (phone: boolean) => {
       ${c.points?.length ? `<ul class="lab-points">${c.points.map((p) => `<li>${esc(p)}</li>`).join("")}</ul>` : ""}
       <p class="dx-chain" aria-label="${T.rChain}"><span>.dcm</span>→<span>.stl</span>→<span>modell.js</span>→<span>canvas</span></p>
       <div class="lab-ctas">
-        <a class="lab-pill" href="/ct-look" target="_blank" rel="noopener noreferrer">${T.rCt}</a>
+        <a class="lab-pill" href="https://kev-ct.vercel.app/ct-look" target="_blank" rel="noopener noreferrer">${T.rCt}</a>
         ${gh ? `<a class="lab-pill" href="${esc(gh)}" target="_blank" rel="noopener noreferrer">GitHub ↗</a>` : ""}
       </div>
     </div>
@@ -162,7 +162,7 @@ const arcadeHtml = () => `
           <p>${UI.gConsentText}</p>
           <div class="lab-ctas">
             <button type="button" class="lab-pill lab-pill--solid" data-dxj="consent">${UI.gConsentStart}</button>
-            <a class="lab-pill" href="/datenschutz" target="_blank" rel="noopener noreferrer">${UI.consentPrivacy}</a>
+            <a class="lab-pill" href="/adhdLab/privacy" target="_blank" rel="noopener noreferrer">${UI.consentPrivacy}</a>
           </div>
         </div>
       </div>
@@ -233,7 +233,7 @@ const dotsHtml = (phone: boolean) => {
       <p class="lab-claim">${esc(c.claim)}</p>
       <p class="dx-note">${phone ? T.dHintTouch : T.dHint}</p>
       <div class="lab-ctas">
-        <a class="lab-pill" href="/lessAdhd#projects">${T.dTry}</a>
+        <a class="lab-pill" href="https://kev-less.vercel.app/lessAdhd#projects">${T.dTry}</a>
         ${gh ? `<a class="lab-pill" href="${esc(gh)}" target="_blank" rel="noopener noreferrer">GitHub ↗</a>` : ""}
       </div>
     </div>

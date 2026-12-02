@@ -110,7 +110,7 @@ document.body.innerHTML = `
     <div class="ai-mark" hidden><span>©</span> Saos</div>
     <footer class="ai-bar ai-bar--bottom" hidden>
       <span class="ai-bar-copy">© copyright <a href="https://github.com/saos-ebb" target="_blank" rel="noopener noreferrer">saos</a> / <a href="mailto:kevin.schaberl.work@gmail.com">kevinschaberl</a></span>
-      <a href="/links">[more stuff]</a>
+      <a href="https://kev-me.vercel.app/links">[more stuff]</a>
       <span class="ai-bar-end">
         <a href="${BASE}/privacy" data-legal="privacy"></a>
         <a href="${BASE}/imprint" data-legal="imprint"></a>
@@ -523,7 +523,7 @@ const PAGES: Record<string, () => string> = {
     <p class="ai-page-lead">${STORY.endLine}</p>
     <ul>
       <li><a href="mailto:kevin.schaberl.work@gmail.com">${STORY.endMail}</a></li>
-      <li><a href="/lessLab">${STORY.endBack}</a></li>
+      <li><a href="https://kev-less.vercel.app/lessLab">${STORY.endBack}</a></li>
     </ul>`,
 };
 
