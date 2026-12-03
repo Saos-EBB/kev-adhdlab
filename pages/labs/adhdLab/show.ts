@@ -95,7 +95,7 @@ const LAYERS = live<Layer[]>({
       { id: "yourbrand", note: "Multi-tenant: Marke und Module aus einer Config", tags: "NestJS · WebSockets" },
       { id: "tschobbo", note: "Scrapt Jobbörsen, schreibt Anschreiben lokal mit llama.cpp", tags: "Node.js · Playwright" },
       { id: "shop", note: "Stripe reserviert nur, Auffälliges wartet auf einen Menschen", tags: "NestJS · Stripe · BullMQ" },
-      { id: "loadtest", note: "Eigener Lastgenerator in C++17, 101 Endpunkte unter Last", tags: "C++17 · epoll · Docker" },
+      { id: "loadtest", note: "Eigener Lastgenerator in C++17, 100 Endpunkte unter Last", tags: "C++17 · epoll · Docker" },
     ] },
     { name: "Datenbank & Daten", rows: [
       { id: "yourbrand", note: "Eigene Datenbank pro Mandant, Row-Level Security", tags: "PostgreSQL · PostGIS" },
@@ -118,7 +118,7 @@ const LAYERS = live<Layer[]>({
       { id: "yourbrand", note: "Multi-tenant: brand and modules from one config", tags: "NestJS · WebSockets" },
       { id: "tschobbo", note: "Scrapes job boards, writes cover letters locally with llama.cpp", tags: "Node.js · Playwright" },
       { id: "shop", note: "Stripe only reserves, anything odd waits for a human", tags: "NestJS · Stripe · BullMQ" },
-      { id: "loadtest", note: "Own load generator in C++17, 101 endpoints under load", tags: "C++17 · epoll · Docker" },
+      { id: "loadtest", note: "Own load generator in C++17, 100 endpoints under load", tags: "C++17 · epoll · Docker" },
     ] },
     { name: "Database & data", rows: [
       { id: "yourbrand", note: "A database per tenant, row-level security", tags: "PostgreSQL · PostGIS" },
